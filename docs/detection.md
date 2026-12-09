@@ -37,7 +37,7 @@ Credential detection is not a substitute for a dedicated secret scanner. A clean
 
 ## Email addresses touching non-ASCII letters
 
-Core 1.8 fixes the over-wide EMAIL matching tracked in [datafog-core#272](https://github.com/DataFog/datafog-core/issues/272), in every format:
+Core 1.8 fixed the over-wide EMAIL matching tracked in [datafog-core#272](https://github.com/DataFog/datafog-core/issues/272), in every format:
 
 - `alice@example.comとbob@example.net` reports both addresses and redacts to `[EMAIL]と[EMAIL]`.
 - `SSNは123-45-6789でメールはalice@example.comです` reports the SSN and address separately and keeps the surrounding Japanese text.
