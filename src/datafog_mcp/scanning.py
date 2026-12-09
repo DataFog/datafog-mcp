@@ -143,7 +143,7 @@ def process_with_engine(
         except DataFogFindingError as exc:
             # Any other finding error is unexpected and may quote the text,
             # so it is left for the caller to contain.
-            if getattr(exc, "code", None) != "review_conflict":
+            if getattr(exc, "detail", None) != "review_conflict":
                 raise
             raise _overlap_conflict(found, getattr(exc, "finding_index", None)) from None
 

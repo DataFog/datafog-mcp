@@ -193,7 +193,8 @@ def test_overlap_refusal_without_an_index_names_no_types(
 
     def conflict(*_args: Any, **_kwargs: Any) -> Any:
         error = DataFogFindingError(f"conflict near {URI}")
-        error.code = "review_conflict"
+        error.code = "review.overlapping_findings"
+        error.detail = "review_conflict"
         raise error
 
     monkeypatch.setattr(server, "transform", conflict)
