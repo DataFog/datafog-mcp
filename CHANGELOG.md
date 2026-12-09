@@ -2,6 +2,13 @@
 
 Notable changes to datafog-mcp. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-12-08
+
+### Changed
+
+- Require datafog-core 2.0.x (`>=2.0.0,<2.1`). Core 2.0 reports errors with catalog codes; findings, spans, and transformed copies are unchanged from datafog-core 1.8, and the four MCP tools behave as before, including the refusal when detections partly overlap.
+- Core exceptions that `datafog_mcp.api` passes to callers carry Core 2.0's error fields: `code` is a catalog code, such as `internal.invalid_request`, and the previous code is now `detail`.
+
 ## [1.2.0] - 2026-11-18
 
 ### Changed

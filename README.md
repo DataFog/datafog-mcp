@@ -29,7 +29,7 @@ DataFog MCP lets an AI agent detect personal data and credentials in local files
 
 Requires **Python 3.10+** and [uv](https://docs.astral.sh/uv/).
 
-On an Intel Mac, also install a [Rust toolchain](https://rustup.rs/) first: datafog-core 1.8 has no prebuilt package for Intel Macs, so the install builds it from source. Apple Silicon, Linux, and Windows install prebuilt packages.
+On an Intel Mac, also install a [Rust toolchain](https://rustup.rs/) first: datafog-core has no prebuilt package for Intel Macs, so the install builds it from source. Apple Silicon, Linux, and Windows install prebuilt packages.
 
 **1. Install DataFog MCP.**
 
@@ -107,7 +107,7 @@ File contents are processed locally. The running server makes no network request
 
 Responses do include paths and metadata, which enter the agent's context and may reach its model provider. Allowed roots restrict **DataFog's** access; they do not restrict other agent tools. Routine scope and workflow settings are advisory. Detection can miss values, and approved allowlist values remain in copies.
 
-Core 1.8 fixes adjacent email addresses in unspaced Japanese and Chinese text. Mixed-script local parts and final domain labels can still be narrowed. [Boundaries and limits →](docs/detection.md#email-addresses-touching-non-ascii-letters)
+Adjacent email addresses in unspaced Japanese and Chinese text are reported separately. Mixed-script local parts and final domain labels can still be narrowed. [Boundaries and limits →](docs/detection.md#email-addresses-touching-non-ascii-letters)
 
 [Privacy boundaries →](docs/privacy.md) · [Configure roots, scope, allowlists, and output folders →](docs/policy.md)
 
